@@ -1,0 +1,6 @@
+{
+  "name": "تطبيق مدرسي لقواعد اللغة العربية",
+  "description": "تطبيق تفاعلي للتقييم الذاتي وحل الأسئلة الوزارية لقواعد اللغة العربية للصف السادس الإعدادي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
